@@ -9,5 +9,4 @@ D[i] = max(D[i], D[j]+1) if array[j] < array[i]
 
 ---
 ### Reference
-[Youtube : 유튜브 ™ 를위한 애드 블록 에 의해 청소 Share
-(이코테 2021 강의 몰아보기) 6. 다이나믹 프로그래밍, 1:05:00 경](https://www.youtube.com/watch?v=5Lu34WIx2Us)
+[Youtube : (이코테 2021 강의 몰아보기) 6. 다이나믹 프로그래밍, 1:05:00 경](https://www.youtube.com/watch?v=5Lu34WIx2Us)
