@@ -1,6 +1,6 @@
 ## LIS (Longest Increasing Subsequence) Algorithm: 최장 증가 부분 수열 알고리즘
 
-D[i] = **array[i]를 마지막 원소로 가지는** 부분 수열의 최대 길이
+D[i] = **array[i]를 마지막 원소로 가지는** 부분 수열의 최대 길이  
 D[i] = max(D[i], D[j]+1) if array[j] < array[i]
 
 
